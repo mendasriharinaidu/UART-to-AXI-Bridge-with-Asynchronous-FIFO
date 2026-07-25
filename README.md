@@ -69,14 +69,23 @@ The simulation verifies the complete data transfer path from UART reception to A
 - 32-bit WDATA generation from packed UART bytes
 - Correct AXI handshake signals (**AWVALID**, **AWREADY**, **WVALID**, **WREADY**, **BREADY**, **BVALID**, and **WLAST**)
 - Successful Incremental and Wrapping Burst transactions
+  
+---
 
   **Figure 1: UART Reception, Asynchronous FIFO Operation, and AXI Burst Write Waveforms**
+  
   <img width="1896" height="721" alt="Screenshot 2026-04-27 074152" src="https://github.com/user-attachments/assets/c8c4c7fb-4322-4e4c-8c34-57848ba76ac8" />
 
+---
+
   **Figure 2: AXI Wrapping Burst Transfer with Address Wrap-Around**
+  
   <img width="1907" height="852" alt="Screenshot 2026-04-27 074701" src="https://github.com/user-attachments/assets/6b40ac78-ef12-44ee-b24e-5f345d16b8e6" />
 
+---
+
   **Figure 3: Simulation Waveforms Verifying AXI Burst Write Transactions and FIFO Data Transfer**
+  
   <img width="1906" height="846" alt="Screenshot 2026-04-27 074357" src="https://github.com/user-attachments/assets/17eb2a50-79df-48f9-89f1-f2fb6bb0598d" />
 
 ---

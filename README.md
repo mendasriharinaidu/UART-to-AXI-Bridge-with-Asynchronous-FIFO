@@ -1,16 +1,16 @@
-# 🚀 UART to AXI Bridge using Asynchronous FIFO
+#  UART to AXI Bridge using Asynchronous FIFO
 
 A hardware bridge designed in **Verilog HDL** that enables reliable communication between a **low-speed UART interface** and a **high-speed AXI bus**. The design employs an **Asynchronous FIFO** for Clock Domain Crossing (CDC), allowing data transfer between independent UART and AXI clock domains while ensuring data integrity.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project implements a UART-to-AXI bridge that receives serial UART data, stores it in an asynchronous FIFO, and transfers the data to an AXI Master Write interface. The bridge supports burst-based AXI transactions, parameterized addressing, and robust CDC techniques for reliable operation across different clock domains.
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - UART Receiver with serial data capture
 - Parity error detection for received UART frames
@@ -28,7 +28,7 @@ This project implements a UART-to-AXI bridge that receives serial UART data, sto
 
 ---
 
-## 🛠 Tools & Technologies
+##  Tools & Technologies
 
 - **Verilog HDL**
 - **Xilinx Vivado**
@@ -39,7 +39,7 @@ This project implements a UART-to-AXI bridge that receives serial UART data, sto
 
 ---
 
-## 🔬 Functional Verification
+##  Functional Verification
 
 A custom Verilog testbench was developed to verify the functionality of the complete bridge.
 
@@ -57,7 +57,7 @@ A custom Verilog testbench was developed to verify the functionality of the comp
 
 ---
 
-## 📈 Simulation Results
+##  Simulation Results
 
 The simulation verifies the complete data transfer path from UART reception to AXI write transactions.
 
@@ -90,7 +90,7 @@ The simulation verifies the complete data transfer path from UART reception to A
 
 ---
 
-## 📚 Learning Outcomes
+##  Learning Outcomes
 
 This project provided hands-on experience in:
 
